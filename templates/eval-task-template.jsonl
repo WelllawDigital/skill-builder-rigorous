@@ -1,0 +1,3 @@
+{"id":"e01","prompt":"<exact user prompt verbatim>","expect":"<observable success criterion — binary or rubric-scorable>","root_cause":"<which Phase 1 root cause this eval exercises>","notes":"<optional: source transcript ID>"}
+{"id":"e02","prompt":"<another exact user prompt>","expect":"<criterion>","root_cause":"<root cause name>","notes":""}
+{"id":"e03","prompt":"<another>","expect":"<criterion>","root_cause":"<root cause name>","notes":""}
